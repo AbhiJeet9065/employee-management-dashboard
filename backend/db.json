@@ -1,0 +1,74 @@
+{
+  "employees": [
+    {
+      "id": "EMP004",
+      "name": "Priya Singh",
+      "gender": "Female",
+      "dob": "1997-09-21",
+      "state": "Uttar Pradesh",
+      "active": true,
+      "image": "https://i.pravatar.cc/150?img=32"
+    },
+    {
+      "id": "EMP005",
+      "name": "Amit Patel",
+      "gender": "Male",
+      "dob": "1993-12-05",
+      "state": "Gujarat",
+      "active": false,
+      "image": "https://i.pravatar.cc/150?img=14"
+    },
+    {
+      "id": "EMP006",
+      "name": "Sneha Kulkarni",
+      "gender": "Female",
+      "dob": "1999-04-18",
+      "state": "Karnataka",
+      "active": true,
+      "image": "https://i.pravatar.cc/150?img=47"
+    },
+    {
+      "id": "EMP007",
+      "name": "Vikram Rao",
+      "gender": "Male",
+      "dob": "1996-11-30",
+      "state": "Telangana",
+      "active": false,
+      "image": "https://i.pravatar.cc/150?img=23"
+    },
+    {
+      "id": "EMP008",
+      "name": "Neha Gupta",
+      "gender": "Female",
+      "dob": "2000-03-12",
+      "state": "Rajasthan",
+      "active": true,
+      "image": "https://i.pravatar.cc/150?img=8"
+    },
+    {
+      "id": "EMP009",
+      "name": "Rohit Mehra",
+      "gender": "Male",
+      "dob": "1994-08-07",
+      "state": "Punjab",
+      "active": true,
+      "image": "https://i.pravatar.cc/150?img=19"
+    },
+    {
+      "id": "EMP010",
+      "name": "Kavita Nair",
+      "gender": "Female",
+      "dob": "1992-05-26",
+      "state": "Kerala",
+      "active": false,
+      "image": "https://i.pravatar.cc/150?img=28"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@test.com",
+      "password": "test@123"
+    }
+  ]
+}
